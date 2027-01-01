@@ -65,6 +65,7 @@ h1,h2,h3,.display{font-family:'Fredoka',system-ui,sans-serif;font-weight:600}
 .feature{background:#fff;border-radius:28px;padding:26px;display:flex;flex-direction:column;gap:10px;box-shadow:0 8px 24px rgba(31,58,95,.08)}
 .feature h3{margin:0;font-size:22px}
 .feature p{margin:0;font-size:16px;line-height:1.55;color:var(--body)}
+.soon{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.06em;color:#7A5A12;background:#FFF2CC;padding:4px 10px;border-radius:10px}
 .icon{width:54px;height:54px;border-radius:18px;display:flex;align-items:center;justify-content:center}
 
 .devices-outer{padding-top:40px;padding-bottom:40px}
